@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-11-08",
+ "updatedAt": "2026-11-15",
  "statuses": {
   "nmao": {
-   "count": 5,
+   "count": 6,
    "errors": []
   },
   "nakka": {
-   "count": 19,
+   "count": 17,
    "errors": []
   },
   "oam": {
@@ -14,11 +14,11 @@
    "errors": []
   },
   "osakamushis": {
-   "count": 5,
+   "count": 6,
    "errors": []
   },
   "minpaku": {
-   "count": 33,
+   "count": 32,
    "errors": []
   },
   "aham": {
@@ -26,7 +26,7 @@
    "errors": []
   },
   "kyohaku": {
-   "count": 10,
+   "count": 19,
    "errors": []
   },
   "momak": {
@@ -54,11 +54,11 @@
    "errors": []
   },
   "fashion": {
-   "count": 1,
+   "count": 2,
    "errors": []
   },
   "bbp": {
-   "count": 1,
+   "count": 0,
    "errors": []
   },
   "narahaku": {
@@ -165,15 +165,6 @@
    "url": "https://kyotocity-kyocera.museum/exhibition/20260912-20261220"
   },
   {
-   "id": "https://www.emuseum.or.jp/exhibition/ex094/index.html@2026-09-12",
-   "title": "特別展 良寛さんーその人と禅ー",
-   "kind": "exhibition",
-   "museumId": "hosomi",
-   "start": "2026-09-12",
-   "end": "2026-11-08",
-   "url": "https://www.emuseum.or.jp/exhibition/ex094/index.html"
-  },
-  {
    "id": "https://www.fashionmuseum.jp/special/mizuki-shigeru/@2026-09-12",
    "title": "特別展「水木しげる 魂の漫画展」",
    "kind": "exhibition",
@@ -181,15 +172,6 @@
    "start": "2026-09-12",
    "end": "2026-11-29",
    "url": "https://www.fashionmuseum.jp/special/mizuki-shigeru/"
-  },
-  {
-   "id": "https://bbpmuseum.jp/exhibition/%e4%b8%8a%e5%89%8d%e6%99%ba%e7%a5%90%e3%81%ae%e8%87%aa%e7%94%bb%e9%81%93-2@2026-09-15",
-   "title": "上前智祐の自画道",
-   "kind": "exhibition",
-   "museumId": "bbp",
-   "start": "2026-09-15",
-   "end": "2026-11-08",
-   "url": "https://bbpmuseum.jp/exhibition/%e4%b8%8a%e5%89%8d%e6%99%ba%e7%a5%90%e3%81%ae%e8%87%aa%e7%94%bb%e9%81%93-2"
   },
   {
    "id": "https://www.pref.nara.lg.jp/n044/p105025.html@2026-09-19",
@@ -409,32 +391,12 @@
   },
   {
    "id": "https://www.minpaku.ac.jp/ai1ec_event/76457@2026-11-05",
-   "title": "みんなみんな『月刊みんぱく』参加型パネルとトークイベント",
+   "title": "みんなみんな『月刊みんぱく』 参加型パネル展示とトークイベント",
    "kind": "event",
    "museumId": "minpaku",
    "start": "2026-11-05",
    "end": "2026-11-24",
    "url": "https://www.minpaku.ac.jp/ai1ec_event/76457"
-  },
-  {
-   "id": "https://www.nmao.go.jp/events/event/20261010_nmao-satellite/@2026-11-08",
-   "title": "お知らせ 「コレナカ NMAOサテライト」開催中( まで)",
-   "kind": "event",
-   "museumId": "nmao",
-   "start": "2026-11-08",
-   "end": "2026-11-08",
-   "url": "https://www.nmao.go.jp/events/event/20261010_nmao-satellite/"
-  },
-  {
-   "id": "https://www.minpaku.ac.jp/ai1ec_event/73364@2026-11-09",
-   "title": "台湾におけるイスラームの展開",
-   "kind": "event",
-   "museumId": "minpaku",
-   "start": "2026-11-09",
-   "end": "2026-11-09",
-   "url": "https://www.minpaku.ac.jp/ai1ec_event/73364",
-   "startTime": "14:30",
-   "endTime": "15:00"
   },
   {
    "id": "https://nakka-art.jp/exhibition-post/osaka-directory-dir13/@2026-11-14",
@@ -446,57 +408,6 @@
    "url": "https://nakka-art.jp/exhibition-post/osaka-directory-dir13/"
   },
   {
-   "id": "https://nakka-art.jp/event-post/osaka-directory13-20261114/@2026-11-14",
-   "title": "Osaka Directory 13 Supported by RICHARD MILLE 橘 葉月 関連イベント アーティスト・トーク",
-   "kind": "event",
-   "museumId": "nakka",
-   "start": "2026-11-14",
-   "end": "2026-11-14",
-   "url": "https://nakka-art.jp/event-post/osaka-directory13-20261114/"
-  },
-  {
-   "id": "https://www.minpaku.ac.jp/ai1ec_event/73938@2026-11-14",
-   "title": "みんぱく映画会「Ainu|ひと」",
-   "kind": "event",
-   "museumId": "minpaku",
-   "start": "2026-11-14",
-   "end": "2026-11-14",
-   "url": "https://www.minpaku.ac.jp/ai1ec_event/73938",
-   "startTime": "10:30",
-   "endTime": "15:50"
-  },
-  {
-   "id": "https://nakka-art.jp/event-post/nichibiten50-20261114/@2026-11-14",
-   "title": "ギャラリートーク NHK日曜美術館50年展 関連イベント 学芸員が選ぶ!おすすめ作品トーク",
-   "kind": "event",
-   "museumId": "nakka",
-   "start": "2026-11-14",
-   "end": "2026-11-14",
-   "url": "https://nakka-art.jp/event-post/nichibiten50-20261114/"
-  },
-  {
-   "id": "https://www.minpaku.ac.jp/ai1ec_event/74401@2026-11-14",
-   "title": "点字体験ワークショップ【11月】",
-   "kind": "event",
-   "museumId": "minpaku",
-   "start": "2026-11-14",
-   "end": "2026-11-14",
-   "url": "https://www.minpaku.ac.jp/ai1ec_event/74401",
-   "startTime": "12:00",
-   "endTime": "15:30"
-  },
-  {
-   "id": "https://www.kyohaku.go.jp/jp/events/mem/202610-11_genji-lec/@2026-11-14",
-   "title": "記念講演会 『源氏物語』と能―芸能化された夢と憧れ―",
-   "kind": "event",
-   "museumId": "kyohaku",
-   "start": "2026-11-14",
-   "end": "2026-11-14",
-   "url": "https://www.kyohaku.go.jp/jp/events/mem/202610-11_genji-lec/",
-   "startTime": "13:30",
-   "endTime": "15:00"
-  },
-  {
    "id": "https://www.osakamushis.jp/news/2026/naniwakoko2026.html#event3@2026-11-15",
    "title": "特集展示「新発見!なにわの考古学2026」関連行事 「体験!なにわの考古学~発掘調査のお仕事体験~」",
    "kind": "event",
@@ -504,6 +415,24 @@
    "start": "2026-11-15",
    "end": "2026-11-15",
    "url": "https://www.osakamushis.jp/news/2026/naniwakoko2026.html#event3"
+  },
+  {
+   "id": "https://www.osakamushis.jp/news/2026/kansai_bunkanohi2026.html@2026-11-16",
+   "title": "「関西文化の日」",
+   "kind": "event",
+   "museumId": "osakamushis",
+   "start": "2026-11-16",
+   "end": "2026-11-16",
+   "url": "https://www.osakamushis.jp/news/2026/kansai_bunkanohi2026.html"
+  },
+  {
+   "id": "https://www.emuseum.or.jp/exhibition/ex095/index.html@2026-11-21",
+   "title": "巨匠ハインツ・ヴェルナーの描いた 物語 メルヘン ―現代マイセンの磁器芸術―",
+   "kind": "exhibition",
+   "museumId": "hosomi",
+   "start": "2026-11-21",
+   "end": "2027-01-31",
+   "url": "https://www.emuseum.or.jp/exhibition/ex095/index.html"
   },
   {
    "id": "https://www.emuseum.or.jp/exhibition/next_exhi.html@2026-11-21",
@@ -952,6 +881,17 @@
    "endTime": "15:30"
   },
   {
+   "id": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/@2027-01-09",
+   "title": "観覧料のみ 土曜講座 ヒツジと日本人",
+   "kind": "event",
+   "museumId": "kyohaku",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "url": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/",
+   "startTime": "13:30",
+   "endTime": "15:00"
+  },
+  {
    "id": "https://kyotocity-kyocera.museum/exhibition/20270115-20270314@2027-01-15",
    "title": "[2026冬期]コレクションルーム 特集「時を塗る-京都のうるしが映した近代」",
    "kind": "exhibition",
@@ -1017,6 +957,39 @@
    "url": "https://www.pref.nara.lg.jp/n044/p105072.html"
   },
   {
+   "id": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/@2027-01-16",
+   "title": "観覧料のみ 土曜講座 茶道具の履歴書―次第が語る来歴と所有者の美意識―",
+   "kind": "event",
+   "museumId": "kyohaku",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "url": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/",
+   "startTime": "13:30",
+   "endTime": "15:00"
+  },
+  {
+   "id": "https://www.minpaku.ac.jp/ai1ec_event/76730@2027-01-17",
+   "title": "お正月や干支のお話を楽しもう",
+   "kind": "event",
+   "museumId": "minpaku",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.minpaku.ac.jp/ai1ec_event/76730",
+   "startTime": "10:30",
+   "endTime": "15:30"
+  },
+  {
+   "id": "https://www.minpaku.ac.jp/ai1ec_event/76720@2027-01-17",
+   "title": "ポストカードをつくろう!~みんぱくでさがす新年のラッキーシンボル~",
+   "kind": "event",
+   "museumId": "minpaku",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "url": "https://www.minpaku.ac.jp/ai1ec_event/76720",
+   "startTime": "10:30",
+   "endTime": "15:30"
+  },
+  {
    "id": "https://www.minpaku.ac.jp/ai1ec_event/75842@2027-01-18",
    "title": "鳥と日本列島の文化――特別展「鳥」の準備状況その1",
    "kind": "event",
@@ -1044,6 +1017,37 @@
    "start": "2027-01-23",
    "end": "2027-01-23",
    "url": "https://www.osakamushis.jp/news/2026/rekihakukoza2026_5.html"
+  },
+  {
+   "id": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/@2027-01-23",
+   "title": "観覧料のみ 土曜講座 植物に託す理想―中国文人と花卉画",
+   "kind": "event",
+   "museumId": "kyohaku",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "url": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/",
+   "startTime": "13:30",
+   "endTime": "15:00"
+  },
+  {
+   "id": "https://www.nmao.go.jp/events/event/chichana_bjtour_20270127/@2027-01-27",
+   "title": "ちっちゃなこどもびじゅつあー 〜絵本もいっしょに〜",
+   "kind": "event",
+   "museumId": "nmao",
+   "start": "2027-01-27",
+   "end": "2027-01-27",
+   "url": "https://www.nmao.go.jp/events/event/chichana_bjtour_20270127/"
+  },
+  {
+   "id": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/@2027-01-30",
+   "title": "観覧料のみ 土曜講座 仏像入門―展示室でみる仏像の歴史―",
+   "kind": "event",
+   "museumId": "kyohaku",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "url": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/",
+   "startTime": "13:30",
+   "endTime": "15:00"
   },
   {
    "id": "https://www.minpaku.ac.jp/ai1ec_event/76165@2027-01-31",
@@ -1075,6 +1079,17 @@
    "url": "https://www.osaka-art-museum.jp/special_exhibition/10344"
   },
   {
+   "id": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/@2027-02-06",
+   "title": "観覧料のみ 土曜講座 かわいい?かっこいい?暮らしのなかのアニマル・デザイン―蒔絵をたのしむ―",
+   "kind": "event",
+   "museumId": "kyohaku",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "url": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/",
+   "startTime": "13:30",
+   "endTime": "15:00"
+  },
+  {
    "id": "https://www.kyohaku.go.jp/jp/exhibitions/feature/b/2027_hina/@2027-02-13",
    "title": "特集展示 雛まつりと人形",
    "kind": "exhibition",
@@ -1082,6 +1097,17 @@
    "start": "2027-02-13",
    "end": "2027-03-22",
    "url": "https://www.kyohaku.go.jp/jp/exhibitions/feature/b/2027_hina/"
+  },
+  {
+   "id": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/@2027-02-13",
+   "title": "観覧料のみ 土曜講座 2000回記念講座 日本人は何を美しいと感じてきたのか―飛鳥から江戸まで、美の変遷1300年―",
+   "kind": "event",
+   "museumId": "kyohaku",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "url": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/",
+   "startTime": "13:30",
+   "endTime": "15:00"
   },
   {
    "id": "https://www.minpaku.ac.jp/ai1ec_event/75862@2027-02-14",
@@ -1115,6 +1141,46 @@
    "endTime": "15:00"
   },
   {
+   "id": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/@2027-02-20",
+   "title": "観覧料のみ 土曜講座 絵画のひみつを科学で探る―修理の現場でわかる色と素材のはなし―",
+   "kind": "event",
+   "museumId": "kyohaku",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "url": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/",
+   "startTime": "13:30",
+   "endTime": "15:00"
+  },
+  {
+   "id": "https://www.nmao.go.jp/events/event/chichana_bjtour_20270224/@2027-02-24",
+   "title": "ちっちゃなこどもびじゅつあー 〜絵本もいっしょに〜",
+   "kind": "event",
+   "museumId": "nmao",
+   "start": "2027-02-24",
+   "end": "2027-02-24",
+   "url": "https://www.nmao.go.jp/events/event/chichana_bjtour_20270224/"
+  },
+  {
+   "id": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/@2027-02-27",
+   "title": "観覧料のみ 土曜講座 「雛まつりと人形2027」の見どころ―新収の享保雛を中心に―",
+   "kind": "event",
+   "museumId": "kyohaku",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "url": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/",
+   "startTime": "13:30",
+   "endTime": "15:00"
+  },
+  {
+   "id": "https://www.fashionmuseum.jp/special/so-en-sho/@2027-03-06",
+   "title": "特別展「第100回記念 装苑賞展」",
+   "kind": "exhibition",
+   "museumId": "fashion",
+   "start": "2027-03-06",
+   "end": "2027-04-18",
+   "url": "https://www.fashionmuseum.jp/special/so-en-sho/"
+  },
+  {
    "id": "https://www.emuseum.or.jp/exhibition/next_exhi.html@2027-03-06",
    "title": "絹の美、織の技 ―山口伊太郎と源氏物語錦織絵巻",
    "kind": "exhibition",
@@ -1122,6 +1188,17 @@
    "start": "2027-03-06",
    "end": "2027-05-09",
    "url": "https://www.emuseum.or.jp/exhibition/next_exhi.html"
+  },
+  {
+   "id": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/@2027-03-06",
+   "title": "観覧料のみ 土曜講座 古墳に副葬された鉄器は、被葬者の何を語るのか?",
+   "kind": "event",
+   "museumId": "kyohaku",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "url": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/",
+   "startTime": "13:30",
+   "endTime": "15:00"
   },
   {
    "id": "https://www.minpaku.ac.jp/ai1ec_event/76286@2027-03-08",
@@ -1191,6 +1268,17 @@
    "start": "2027-03-20",
    "end": "2027-03-20",
    "url": "https://www.shigamuseum.jp/events/15100/"
+  },
+  {
+   "id": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/@2027-03-20",
+   "title": "観覧料のみ 土曜講座 災害から文化財を救え!―水害への対策―",
+   "kind": "event",
+   "museumId": "kyohaku",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "url": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/",
+   "startTime": "13:30",
+   "endTime": "15:00"
   },
   {
    "id": "https://www.minpaku.ac.jp/ai1ec_event/76289@2027-03-28",
