@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-11-15",
+ "updatedAt": "2026-11-22",
  "statuses": {
   "nmao": {
    "count": 6,
    "errors": []
   },
   "nakka": {
-   "count": 17,
+   "count": 18,
    "errors": []
   },
   "oam": {
@@ -14,7 +14,7 @@
    "errors": []
   },
   "osakamushis": {
-   "count": 6,
+   "count": 4,
    "errors": []
   },
   "minpaku": {
@@ -26,7 +26,7 @@
    "errors": []
   },
   "kyohaku": {
-   "count": 19,
+   "count": 18,
    "errors": []
   },
   "momak": {
@@ -42,7 +42,7 @@
    "errors": []
   },
   "hosomi": {
-   "count": 3,
+   "count": 2,
    "errors": []
   },
   "hyogo": {
@@ -66,7 +66,7 @@
    "errors": []
   },
   "naramuseum": {
-   "count": 6,
+   "count": 4,
    "errors": []
   },
   "miho": {
@@ -74,11 +74,11 @@
    "errors": []
   },
   "shiga": {
-   "count": 10,
+   "count": 9,
    "errors": []
   },
   "momaw": {
-   "count": 4,
+   "count": 5,
    "errors": []
   }
  },
@@ -174,24 +174,6 @@
    "url": "https://www.fashionmuseum.jp/special/mizuki-shigeru/"
   },
   {
-   "id": "https://www.pref.nara.lg.jp/n044/p105025.html@2026-09-19",
-   "title": "昭和100年企画「新収蔵記念/生誕140年 富本憲吉と昭和」",
-   "kind": "exhibition",
-   "museumId": "naramuseum",
-   "start": "2026-09-19",
-   "end": "2026-11-15",
-   "url": "https://www.pref.nara.lg.jp/n044/p105025.html"
-  },
-  {
-   "id": "https://www.pref.nara.lg.jp/n044/p105026.html@2026-09-19",
-   "title": "特別展「時代を越えて~日本画のゆくえ 特集展示:近代奈良の日本画家 庄田鶴友と植中直斎」",
-   "kind": "exhibition",
-   "museumId": "naramuseum",
-   "start": "2026-09-19",
-   "end": "2026-11-15",
-   "url": "https://www.pref.nara.lg.jp/n044/p105026.html"
-  },
-  {
    "id": "https://kyotocity-kyocera.museum/exhibition/20260919-20261220@2026-09-19",
    "title": "生誕140年記念 染織家 山鹿清華─宙翔ぶイマジネーション",
    "kind": "exhibition",
@@ -262,15 +244,6 @@
    "start": "2026-10-03",
    "end": "2026-12-06",
    "url": "https://kyotocity-kyocera.museum/exhibition/20261003-20261206"
-  },
-  {
-   "id": "https://www.shigamuseum.jp/exhibitions/14631/@2026-10-06",
-   "title": "ラボ <国立印刷局との連携企画>「お札を支える伝統技術~すき入れ・凹版・彩紋の世界~」",
-   "kind": "exhibition",
-   "museumId": "shiga",
-   "start": "2026-10-06",
-   "end": "2026-11-15",
-   "url": "https://www.shigamuseum.jp/exhibitions/14631/"
   },
   {
    "id": "https://www.kyohaku.go.jp/jp/events/indoor/20261006_workshop/@2026-10-06",
@@ -408,24 +381,6 @@
    "url": "https://nakka-art.jp/exhibition-post/osaka-directory-dir13/"
   },
   {
-   "id": "https://www.osakamushis.jp/news/2026/naniwakoko2026.html#event3@2026-11-15",
-   "title": "特集展示「新発見!なにわの考古学2026」関連行事 「体験!なにわの考古学~発掘調査のお仕事体験~」",
-   "kind": "event",
-   "museumId": "osakamushis",
-   "start": "2026-11-15",
-   "end": "2026-11-15",
-   "url": "https://www.osakamushis.jp/news/2026/naniwakoko2026.html#event3"
-  },
-  {
-   "id": "https://www.osakamushis.jp/news/2026/kansai_bunkanohi2026.html@2026-11-16",
-   "title": "「関西文化の日」",
-   "kind": "event",
-   "museumId": "osakamushis",
-   "start": "2026-11-16",
-   "end": "2026-11-16",
-   "url": "https://www.osakamushis.jp/news/2026/kansai_bunkanohi2026.html"
-  },
-  {
    "id": "https://www.emuseum.or.jp/exhibition/ex095/index.html@2026-11-21",
    "title": "巨匠ハインツ・ヴェルナーの描いた 物語 メルヘン ―現代マイセンの磁器芸術―",
    "kind": "exhibition",
@@ -435,37 +390,6 @@
    "url": "https://www.emuseum.or.jp/exhibition/ex095/index.html"
   },
   {
-   "id": "https://www.emuseum.or.jp/exhibition/next_exhi.html@2026-11-21",
-   "title": "巨匠ハインツ・ヴェルナーの描いた物語(メルヘン)―現代マイセンの磁器芸術―",
-   "kind": "exhibition",
-   "museumId": "hosomi",
-   "start": "2026-11-21",
-   "end": "2027-01-31",
-   "url": "https://www.emuseum.or.jp/exhibition/next_exhi.html"
-  },
-  {
-   "id": "https://www.minpaku.ac.jp/ai1ec_event/72960@2026-11-21",
-   "title": "沙流川のほとりで暮らす縁を大事にする",
-   "kind": "event",
-   "museumId": "minpaku",
-   "start": "2026-11-21",
-   "end": "2026-11-21",
-   "url": "https://www.minpaku.ac.jp/ai1ec_event/72960",
-   "startTime": "13:30",
-   "endTime": "15:00"
-  },
-  {
-   "id": "https://www.minpaku.ac.jp/ai1ec_event/75683@2026-11-21",
-   "title": "特別展・令和8年度アイヌ工芸品展関連MMPワークショップ「さわると楽しいアイヌ文様のブックカバーを作ろう」",
-   "kind": "event",
-   "museumId": "minpaku",
-   "start": "2026-11-21",
-   "end": "2026-11-21",
-   "url": "https://www.minpaku.ac.jp/ai1ec_event/75683",
-   "startTime": "10:30",
-   "endTime": "15:30"
-  },
-  {
    "id": "https://www.minpaku.ac.jp/ai1ec_event/76111@2026-11-21",
    "title": "第44回比較文明学会大会 人類にとって不可視のものとは何か―見えないものの比較文明学",
    "kind": "event",
@@ -473,26 +397,6 @@
    "start": "2026-11-21",
    "end": "2026-11-23",
    "url": "https://www.minpaku.ac.jp/ai1ec_event/76111"
-  },
-  {
-   "id": "https://www.kyohaku.go.jp/jp/events/mem/202610-11_genji-lec/@2026-11-21",
-   "title": "記念講演会 『源氏物語』の美術―展開と特質―",
-   "kind": "event",
-   "museumId": "kyohaku",
-   "start": "2026-11-21",
-   "end": "2026-11-21",
-   "url": "https://www.kyohaku.go.jp/jp/events/mem/202610-11_genji-lec/",
-   "startTime": "13:30",
-   "endTime": "15:00"
-  },
-  {
-   "id": "https://www.minpaku.ac.jp/ai1ec_event/76247@2026-11-22",
-   "title": "特別展・令和8年度アイヌ工芸品展関連MMPワークショップ 「アイヌのお話を楽しもう」",
-   "kind": "event",
-   "museumId": "minpaku",
-   "start": "2026-11-22",
-   "end": "2026-11-22",
-   "url": "https://www.minpaku.ac.jp/ai1ec_event/76247"
   },
   {
    "id": "https://nakka-art.jp/event-post/nichibiten50-20261123/@2026-11-23",
@@ -598,6 +502,15 @@
    "url": "https://www.nmao.go.jp/events/event/20261201_stratified-languages/"
   },
   {
+   "id": "https://www.osakamushis.jp/news/2026/rekihakukoza2026_4.html@2026-12-05",
+   "title": "【無料開催となりました】 なにわ歴博講座「“民俗”はどこから来て、どこへ行くのか ―伝承の創造と変容―」",
+   "kind": "event",
+   "museumId": "osakamushis",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "url": "https://www.osakamushis.jp/news/2026/rekihakukoza2026_4.html"
+  },
+  {
    "id": "https://www.nmao.go.jp/events/event/kid_nobinobi_20261205/@2026-12-05",
    "title": "こどもノビノビびじゅつかん",
    "kind": "event",
@@ -618,15 +531,6 @@
    "url": "https://www.nmao.go.jp/events/event/dare_waiwai_20261205/",
    "startTime": "14:00",
    "endTime": "15:00"
-  },
-  {
-   "id": "https://www.osakamushis.jp/news/2026/rekihakukoza2026_4.html@2026-12-05",
-   "title": "なにわ歴博講座「“民俗”はどこから来て、どこへ行くのか ―伝承の創造と変容―」",
-   "kind": "event",
-   "museumId": "osakamushis",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.osakamushis.jp/news/2026/rekihakukoza2026_4.html"
   },
   {
    "id": "https://nakka-art.jp/event-post/nichibiten50-20261205/@2026-12-05",
@@ -667,6 +571,17 @@
    "url": "https://www.shigamuseum.jp/exhibitions/14900/"
   },
   {
+   "id": "https://www.minpaku.ac.jp/ai1ec_event/76921@2026-12-10",
+   "title": "文化遺産防災のための日本・トルコ国際シンポジウム 災害復興と文化遺産",
+   "kind": "event",
+   "museumId": "minpaku",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "url": "https://www.minpaku.ac.jp/ai1ec_event/76921",
+   "startTime": "15:00",
+   "endTime": "20:00"
+  },
+  {
    "id": "https://nakka-art.jp/event-post/daiei-20261211/@2026-12-11",
    "title": "ギャラリートーク 大英博物館日本美術コレクション 百花繚乱〜海を越えた江戸絵画 関連イベント 学芸員によるギャラリートーク",
    "kind": "event",
@@ -696,6 +611,15 @@
    "url": "https://www.shigamuseum.jp/events/15105/"
   },
   {
+   "id": "https://www.minpaku.ac.jp/ai1ec_event/76855@2026-12-12",
+   "title": "境界をつくり、横断し、再編する――エスニシティ、宗教、身体化された共在",
+   "kind": "event",
+   "museumId": "minpaku",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "url": "https://www.minpaku.ac.jp/ai1ec_event/76855"
+  },
+  {
    "id": "https://www.minpaku.ac.jp/ai1ec_event/75477@2026-12-12",
    "title": "点字体験ワークショップ【12月】",
    "kind": "event",
@@ -705,6 +629,15 @@
    "url": "https://www.minpaku.ac.jp/ai1ec_event/75477",
    "startTime": "12:00",
    "endTime": "15:30"
+  },
+  {
+   "id": "https://www.momaw.jp/event/20261213talkevent/@2026-12-13",
+   "title": "トークイベント「もののをかしをめぐって」 前川修×鈴木崇",
+   "kind": "event",
+   "museumId": "momaw",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "url": "https://www.momaw.jp/event/20261213talkevent/"
   },
   {
    "id": "https://www.minpaku.ac.jp/ai1ec_event/76374@2026-12-13",
@@ -853,7 +786,7 @@
   },
   {
    "id": "https://nakka-art.jp/event-post/daiei-20270104/@2027-01-04",
-   "title": "大英博物館日本美術コレクション 百花繚乱〜海を越えた江戸絵画 関連イベント 大阪中之島美術館 ナッカキッズデー",
+   "title": "大英博物館日本美術コレクション 百花繚乱〜海を越えた江戸絵画 関連イベント ナッカキッズデー",
    "kind": "event",
    "museumId": "nakka",
    "start": "2027-01-04",
@@ -1001,6 +934,15 @@
    "endTime": "15:00"
   },
   {
+   "id": "https://nakka-art.jp/event-post/osaka-directory15-20270123/@2027-01-23",
+   "title": "Osaka Directory 15 Supported by RICHARD MILLE 乾 真裕子 関連イベント 大阪中之島美術館 アーティスト・トーク",
+   "kind": "event",
+   "museumId": "nakka",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "url": "https://nakka-art.jp/event-post/osaka-directory15-20270123/"
+  },
+  {
    "id": "https://nakka-art.jp/exhibition-post/osaka-directory-dir15/@2027-01-23",
    "title": "Osaka Directory 15 Supported by RICHARD MILLE 大阪中之島美術館 乾 真裕子",
    "kind": "exhibition",
@@ -1011,7 +953,7 @@
   },
   {
    "id": "https://www.osakamushis.jp/news/2026/rekihakukoza2026_5.html@2027-01-23",
-   "title": "なにわ歴博講座なにわ歴博講座「『藪明山』とは何者か? ―キーワードで読み解く明山の海外戦略―」",
+   "title": "【無料開催となりました】 なにわ歴博講座なにわ歴博講座「『藪明山』とは何者か? ―キーワードで読み解く明山の海外戦略―」",
    "kind": "event",
    "museumId": "osakamushis",
    "start": "2027-01-23",
@@ -1088,6 +1030,17 @@
    "url": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/",
    "startTime": "13:30",
    "endTime": "15:00"
+  },
+  {
+   "id": "https://www.minpaku.ac.jp/ai1ec_event/76997@2027-02-13",
+   "title": "点字体験ワークショップ【2月】",
+   "kind": "event",
+   "museumId": "minpaku",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "url": "https://www.minpaku.ac.jp/ai1ec_event/76997",
+   "startTime": "12:00",
+   "endTime": "15:30"
   },
   {
    "id": "https://www.kyohaku.go.jp/jp/exhibitions/feature/b/2027_hina/@2027-02-13",
