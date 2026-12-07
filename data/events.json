@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-11-29",
+ "updatedAt": "2026-12-07",
  "statuses": {
   "nmao": {
-   "count": 7,
+   "count": 6,
    "errors": []
   },
   "nakka": {
-   "count": 16,
+   "count": 15,
    "errors": []
   },
   "oam": {
@@ -18,15 +18,15 @@
    "errors": []
   },
   "minpaku": {
-   "count": 29,
+   "count": 28,
    "errors": []
   },
   "aham": {
-   "count": 5,
+   "count": 4,
    "errors": []
   },
   "kyohaku": {
-   "count": 19,
+   "count": 17,
    "errors": []
   },
   "momak": {
@@ -58,7 +58,7 @@
    "errors": []
   },
   "bbp": {
-   "count": 0,
+   "count": 2,
    "errors": []
   },
   "narahaku": {
@@ -70,11 +70,11 @@
    "errors": []
   },
   "miho": {
-   "count": 4,
+   "count": 1,
    "errors": []
   },
   "shiga": {
-   "count": 7,
+   "count": 6,
    "errors": []
   },
   "momaw": {
@@ -129,15 +129,6 @@
    "url": "https://kyotocity-kyocera.museum/exhibition/20260912-20261220"
   },
   {
-   "id": "https://www.fashionmuseum.jp/special/mizuki-shigeru/@2026-09-12",
-   "title": "特別展「水木しげる 魂の漫画展」",
-   "kind": "exhibition",
-   "museumId": "fashion",
-   "start": "2026-09-12",
-   "end": "2026-11-29",
-   "url": "https://www.fashionmuseum.jp/special/mizuki-shigeru/"
-  },
-  {
    "id": "https://kyotocity-kyocera.museum/exhibition/20260919-20261220@2026-09-19",
    "title": "生誕140年記念 染織家 山鹿清華─宙翔ぶイマジネーション",
    "kind": "exhibition",
@@ -156,33 +147,6 @@
    "url": "https://www.minpaku.ac.jp/ai1ec_event/69685"
   },
   {
-   "id": "https://www.miho.jp/exhibition/autumn2026-2/@2026-09-26",
-   "title": "MIHO MUSEUMコレクション 花ひらく寛永の美",
-   "kind": "exhibition",
-   "museumId": "miho",
-   "start": "2026-09-26",
-   "end": "2026-12-06",
-   "url": "https://www.miho.jp/exhibition/autumn2026-2/"
-  },
-  {
-   "id": "https://www.miho.jp/exhibition/collection/@2026-09-26",
-   "title": "MIHO MUSEUM世界の古代美術コレクション",
-   "kind": "exhibition",
-   "museumId": "miho",
-   "start": "2026-09-26",
-   "end": "2026-12-06",
-   "url": "https://www.miho.jp/exhibition/collection/"
-  },
-  {
-   "id": "https://www.miho.jp/exhibition/autumn2026/@2026-09-26",
-   "title": "百済寺と近江の仏教美術ー百済寺秘仏公開によせてー",
-   "kind": "exhibition",
-   "museumId": "miho",
-   "start": "2026-09-26",
-   "end": "2026-12-06",
-   "url": "https://www.miho.jp/exhibition/autumn2026/"
-  },
-  {
    "id": "https://www.shigamuseum.jp/exhibitions/14001/@2026-10-03",
    "title": "ASK湖北における現代美術展 金氏徹平 煙と霧 中山道柏原宿(館外展示・米原市)",
    "kind": "exhibition",
@@ -190,42 +154,6 @@
    "start": "2026-10-03",
    "end": "2026-12-13",
    "url": "https://www.shigamuseum.jp/exhibitions/14001/"
-  },
-  {
-   "id": "https://www.aham.jp/exhibition/future/wyeth/@2026-10-03",
-   "title": "あべのハルカス美術館 大阪市 阿倍野区阿倍野筋 あべのハルカス16階 アンドリュー・ワイエス展",
-   "kind": "exhibition",
-   "museumId": "aham",
-   "start": "2026-10-03",
-   "end": "2026-12-06",
-   "url": "https://www.aham.jp/exhibition/future/wyeth/"
-  },
-  {
-   "id": "https://kyotocity-kyocera.museum/exhibition/20261003-20261206@2026-10-03",
-   "title": "禅とジブリ",
-   "kind": "exhibition",
-   "museumId": "kyocera",
-   "start": "2026-10-03",
-   "end": "2026-12-06",
-   "url": "https://kyotocity-kyocera.museum/exhibition/20261003-20261206"
-  },
-  {
-   "id": "https://www.kyohaku.go.jp/jp/events/indoor/20261006_workshop/@2026-10-06",
-   "title": "ワークショップ(館内) 特別展ワークショップ「あそんで・あわせて源氏物語」",
-   "kind": "event",
-   "museumId": "kyohaku",
-   "start": "2026-10-06",
-   "end": "2026-11-29",
-   "url": "https://www.kyohaku.go.jp/jp/events/indoor/20261006_workshop/"
-  },
-  {
-   "id": "https://www.kyohaku.go.jp/jp/exhibitions/special/2026_genji/@2026-10-06",
-   "title": "特別展 源氏物語 王朝のかがやき",
-   "kind": "exhibition",
-   "museumId": "kyohaku",
-   "start": "2026-10-06",
-   "end": "2026-11-29",
-   "url": "https://www.kyohaku.go.jp/jp/exhibitions/special/2026_genji/"
   },
   {
    "id": "https://kyotocity-kyocera.museum/exhibition/20261009-20261213@2026-10-09",
@@ -300,15 +228,6 @@
    "url": "https://www.momaw.jp/exhibit/2026suzuki/"
   },
   {
-   "id": "https://www.momaw.jp/exhibit/2026col_prints_3rd/@2026-10-24",
-   "title": "MOMAWコレクション 版画と美術散歩 第3期 マティス『ジャズ』と―孔版の小道",
-   "kind": "exhibition",
-   "museumId": "momaw",
-   "start": "2026-10-24",
-   "end": "2026-11-29",
-   "url": "https://www.momaw.jp/exhibit/2026col_prints_3rd/"
-  },
-  {
    "id": "https://www.momak.go.jp/Japanese/?p=130297@2026-10-24",
    "title": "ジュエリーは、誰を夢みる",
    "kind": "exhibition",
@@ -354,13 +273,13 @@
    "url": "https://www.osakamushis.jp/news/2026/okudabennjiro.html"
   },
   {
-   "id": "https://www.shigamuseum.jp/events/14239/@2026-11-29",
-   "title": "展覧会関連イベント 「金氏徹平 煙と霧 中山道柏原宿」展 アーティストトーク",
-   "kind": "event",
-   "museumId": "shiga",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "url": "https://www.shigamuseum.jp/events/14239/"
+   "id": "https://www.fashionmuseum.jp/special/closed_for_maintenance/@2026-11-30",
+   "title": "展覧会は開催しておりません",
+   "kind": "exhibition",
+   "museumId": "fashion",
+   "start": "2026-11-30",
+   "end": "2027-03-05",
+   "url": "https://www.fashionmuseum.jp/special/closed_for_maintenance/"
   },
   {
    "id": "https://www.nmao.go.jp/events/event/collection20261201/@2026-12-01",
@@ -372,6 +291,15 @@
    "url": "https://www.nmao.go.jp/events/event/collection20261201/"
   },
   {
+   "id": "https://www.nmao.go.jp/events/event/colle-naka_stamp-rally/@2026-12-01",
+   "title": "中之島をめぐる Digital Stamp Rally",
+   "kind": "exhibition",
+   "museumId": "nmao",
+   "start": "2026-12-01",
+   "end": "2027-02-28",
+   "url": "https://www.nmao.go.jp/events/event/colle-naka_stamp-rally/"
+  },
+  {
    "id": "https://www.nmao.go.jp/events/event/20261201_stratified-languages/@2026-12-01",
    "title": "特別展 コトバの重なる場所",
    "kind": "exhibition",
@@ -381,55 +309,13 @@
    "url": "https://www.nmao.go.jp/events/event/20261201_stratified-languages/"
   },
   {
-   "id": "https://www.osakamushis.jp/news/2026/rekihakukoza2026_4.html@2026-12-05",
-   "title": "【無料開催となりました】 なにわ歴博講座「“民俗”はどこから来て、どこへ行くのか ―伝承の創造と変容―」",
-   "kind": "event",
-   "museumId": "osakamushis",
+   "id": "https://www.momaw.jp/exhibit/2026col_prints_4th/@2026-12-05",
+   "title": "MOMAWコレクション 版画と美術散歩 第4期:カンディンスキー『響き』と―凸版の小道",
+   "kind": "exhibition",
+   "museumId": "momaw",
    "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.osakamushis.jp/news/2026/rekihakukoza2026_4.html"
-  },
-  {
-   "id": "https://www.nmao.go.jp/events/event/kid_nobinobi_20261205/@2026-12-05",
-   "title": "こどもノビノビびじゅつかん",
-   "kind": "event",
-   "museumId": "nmao",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.nmao.go.jp/events/event/kid_nobinobi_20261205/",
-   "startTime": "11:00",
-   "endTime": "12:00"
-  },
-  {
-   "id": "https://www.nmao.go.jp/events/event/dare_waiwai_20261205/@2026-12-05",
-   "title": "だれでもワイワイびじゅつかん",
-   "kind": "event",
-   "museumId": "nmao",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://www.nmao.go.jp/events/event/dare_waiwai_20261205/",
-   "startTime": "14:00",
-   "endTime": "15:00"
-  },
-  {
-   "id": "https://nakka-art.jp/event-post/nichibiten50-20261205/@2026-12-05",
-   "title": "トークイベント NHK日曜美術館50年展 関連イベント 井上涼の歌&トークショーwith NHK日曜美術館50年展",
-   "kind": "event",
-   "museumId": "nakka",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "url": "https://nakka-art.jp/event-post/nichibiten50-20261205/"
-  },
-  {
-   "id": "https://www.minpaku.ac.jp/ai1ec_event/75491@2026-12-06",
-   "title": "カエカ体験─オヒョウ樹皮の糸づくり",
-   "kind": "event",
-   "museumId": "minpaku",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "url": "https://www.minpaku.ac.jp/ai1ec_event/75491",
-   "startTime": "10:30",
-   "endTime": "15:45"
+   "end": "2027-01-11",
+   "url": "https://www.momaw.jp/exhibit/2026col_prints_4th/"
   },
   {
    "id": "https://nakka-art.jp/event-post/nichibiten50-20261208/@2026-12-08",
@@ -978,6 +864,15 @@
    "endTime": "15:00"
   },
   {
+   "id": "https://www.osakamushis.jp/news/2026/tenjigae/261105.html#event1@2027-02-07",
+   "title": "常設展示更新7階「杭全神社所蔵『剣 銘 國永』を初公開」関連行事 講演会「杭全神社の五条國永―三条宗近の流れ」",
+   "kind": "event",
+   "museumId": "osakamushis",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "url": "https://www.osakamushis.jp/news/2026/tenjigae/261105.html#event1"
+  },
+  {
    "id": "https://www.nmao.go.jp/events/event/ws_20270213/@2027-02-13",
    "title": "国立国際美術館プレ50周年記念プログラム 中之島から見る国立国際美術館/国立国際美術館から見る中之島 ワークショップ1:大阪で「コトバの重なる場所」を探す",
    "kind": "event",
@@ -1080,6 +975,15 @@
    "endTime": "15:00"
   },
   {
+   "id": "https://www.emuseum.or.jp/exhibition/next_exhi.html@2027-03-06",
+   "title": "「絹の美、織の技 ―山口伊太郎と源氏物語錦織絵巻」",
+   "kind": "exhibition",
+   "museumId": "hosomi",
+   "start": "2027-03-06",
+   "end": "2027-05-09",
+   "url": "https://www.emuseum.or.jp/exhibition/next_exhi.html"
+  },
+  {
    "id": "https://www.fashionmuseum.jp/special/so-en-sho/@2027-03-06",
    "title": "特別展「第100回記念 装苑賞展」",
    "kind": "exhibition",
@@ -1087,15 +991,6 @@
    "start": "2027-03-06",
    "end": "2027-04-18",
    "url": "https://www.fashionmuseum.jp/special/so-en-sho/"
-  },
-  {
-   "id": "https://www.emuseum.or.jp/exhibition/next_exhi.html@2027-03-06",
-   "title": "絹の美、織の技 ―山口伊太郎と源氏物語錦織絵巻",
-   "kind": "exhibition",
-   "museumId": "hosomi",
-   "start": "2027-03-06",
-   "end": "2027-05-09",
-   "url": "https://www.emuseum.or.jp/exhibition/next_exhi.html"
   },
   {
    "id": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/@2027-03-06",
@@ -1200,6 +1095,15 @@
    "endTime": "15:15"
   },
   {
+   "id": "https://bbpmuseum.jp/exhibition/bb%e3%83%97%e3%83%a9%e3%82%b6%e7%be%8e%e8%a1%93%e9%a4%a8%e3%82%b3%e3%83%ac%e3%82%af%e3%82%b7%e3%83%a7%e3%83%b3%e5%b1%95%e3%80%80%e3%83%9d%e3%83%a9%e3%83%aa%e3%82%b9%e3%80%80-%e4%bb%ae%e7%a7%b0@2027-04-06",
+   "title": "BBプラザ美術館コレクション展 ポラリス (仮称)",
+   "kind": "exhibition",
+   "museumId": "bbp",
+   "start": "2027-04-06",
+   "end": "2027-06-27",
+   "url": "https://bbpmuseum.jp/exhibition/bb%e3%83%97%e3%83%a9%e3%82%b6%e7%be%8e%e8%a1%93%e9%a4%a8%e3%82%b3%e3%83%ac%e3%82%af%e3%82%b7%e3%83%a7%e3%83%b3%e5%b1%95%e3%80%80%e3%83%9d%e3%83%a9%e3%83%aa%e3%82%b9%e3%80%80-%e4%bb%ae%e7%a7%b0"
+  },
+  {
    "id": "https://www.kyohaku.go.jp/jp/exhibitions/special/2027_kano/@2027-04-20",
    "title": "特別展 京都国立博物館開館130周年記念 特別展 大狩野派 <第1部 室町~桃山編>",
    "kind": "exhibition",
@@ -1207,6 +1111,15 @@
    "start": "2027-04-20",
    "end": "2027-05-30",
    "url": "https://www.kyohaku.go.jp/jp/exhibitions/special/2027_kano/"
+  },
+  {
+   "id": "https://kyotocity-kyocera.museum/exhibition/20270424-20270530@2027-04-24",
+   "title": "森本啓太:寄せては返す Closer, Further, Again",
+   "kind": "exhibition",
+   "museumId": "kyocera",
+   "start": "2027-04-24",
+   "end": "2027-05-30",
+   "url": "https://kyotocity-kyocera.museum/exhibition/20270424-20270530"
   },
   {
    "id": "https://www.osaka-art-museum.jp/special_exhibition/muto@2027-04-24",
@@ -1261,6 +1174,15 @@
    "start": "2027-07-31",
    "end": "2027-09-26",
    "url": "https://www.aham.jp/exhibition/future/leiji-m-999/"
+  },
+  {
+   "id": "https://bbpmuseum.jp/exhibition/%e5%9c%b0%e7%90%83%e3%81%8c%e6%9c%80%e6%9c%9f%e3%82%92%e8%bf%8e%e3%81%88%e3%82%8b%e3%81%be%e3%81%a7%e3%81%ab%e8%a6%8b%e3%81%9b%e3%81%a6%e3%81%8a%e3%81%8d%e3%81%9f%e3%81%84%e2%80%95%e4%b8%89%e6%b5%a6@2027-09-14",
+   "title": "地球が最期を迎えるまでに見せておきたい―三浦徹コレクション ―タカハシノブオ・高野卯港・松村光秀・堀尾昭子・堀尾貞治 ―(仮称)",
+   "kind": "exhibition",
+   "museumId": "bbp",
+   "start": "2027-09-14",
+   "end": "2027-11-03",
+   "url": "https://bbpmuseum.jp/exhibition/%e5%9c%b0%e7%90%83%e3%81%8c%e6%9c%80%e6%9c%9f%e3%82%92%e8%bf%8e%e3%81%88%e3%82%8b%e3%81%be%e3%81%a7%e3%81%ab%e8%a6%8b%e3%81%9b%e3%81%a6%e3%81%8a%e3%81%8d%e3%81%9f%e3%81%84%e2%80%95%e4%b8%89%e6%b5%a6"
   },
   {
    "id": "https://kyotocity-kyocera.museum/exhibition/20271002-20271212@2027-10-02",
