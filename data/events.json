@@ -1,24 +1,24 @@
 {
- "updatedAt": "2026-12-07",
+ "updatedAt": "2026-12-14",
  "statuses": {
   "nmao": {
-   "count": 6,
-   "errors": []
-  },
-  "nakka": {
-   "count": 15,
-   "errors": []
-  },
-  "oam": {
    "count": 7,
    "errors": []
   },
+  "nakka": {
+   "count": 13,
+   "errors": []
+  },
+  "oam": {
+   "count": 8,
+   "errors": []
+  },
   "osakamushis": {
-   "count": 4,
+   "count": 5,
    "errors": []
   },
   "minpaku": {
-   "count": 28,
+   "count": 25,
    "errors": []
   },
   "aham": {
@@ -26,7 +26,7 @@
    "errors": []
   },
   "kyohaku": {
-   "count": 17,
+   "count": 18,
    "errors": []
   },
   "momak": {
@@ -34,7 +34,7 @@
    "errors": []
   },
   "kyocera": {
-   "count": 12,
+   "count": 11,
    "errors": []
   },
   "bunpaku": {
@@ -74,11 +74,11 @@
    "errors": []
   },
   "shiga": {
-   "count": 6,
+   "count": 10,
    "errors": []
   },
   "momaw": {
-   "count": 5,
+   "count": 4,
    "errors": []
   }
  },
@@ -145,24 +145,6 @@
    "start": "2026-09-25",
    "end": "2026-12-15",
    "url": "https://www.minpaku.ac.jp/ai1ec_event/69685"
-  },
-  {
-   "id": "https://www.shigamuseum.jp/exhibitions/14001/@2026-10-03",
-   "title": "ASK湖北における現代美術展 金氏徹平 煙と霧 中山道柏原宿(館外展示・米原市)",
-   "kind": "exhibition",
-   "museumId": "shiga",
-   "start": "2026-10-03",
-   "end": "2026-12-13",
-   "url": "https://www.shigamuseum.jp/exhibitions/14001/"
-  },
-  {
-   "id": "https://kyotocity-kyocera.museum/exhibition/20261009-20261213@2026-10-09",
-   "title": "[2026秋期]コレクションルーム 特集「美術館物語 市美の産声」",
-   "kind": "exhibition",
-   "museumId": "kyocera",
-   "start": "2026-10-09",
-   "end": "2026-12-13",
-   "url": "https://kyotocity-kyocera.museum/exhibition/20261009-20261213"
   },
   {
    "id": "https://www.osaka-art-museum.jp/planned_exhibition/10410@2026-10-09",
@@ -246,15 +228,6 @@
    "url": "https://nakka-art.jp/exhibition-post/daiei-ten2026/"
   },
   {
-   "id": "https://nakka-art.jp/exhibition-post/osaka-directory-dir13/@2026-11-14",
-   "title": "Osaka Directory 13 Supported by RICHARD MILLE 橘 葉月",
-   "kind": "exhibition",
-   "museumId": "nakka",
-   "start": "2026-11-14",
-   "end": "2026-12-13",
-   "url": "https://nakka-art.jp/exhibition-post/osaka-directory-dir13/"
-  },
-  {
    "id": "https://www.emuseum.or.jp/exhibition/ex095/index.html@2026-11-21",
    "title": "巨匠ハインツ・ヴェルナーの描いた 物語 メルヘン ―現代マイセンの磁器芸術―",
    "kind": "exhibition",
@@ -318,13 +291,13 @@
    "url": "https://www.momaw.jp/exhibit/2026col_prints_4th/"
   },
   {
-   "id": "https://nakka-art.jp/event-post/nichibiten50-20261208/@2026-12-08",
-   "title": "ギャラリートーク NHK日曜美術館50年展 関連イベント 学芸員が選ぶ!おすすめ作品トーク",
-   "kind": "event",
-   "museumId": "nakka",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "url": "https://nakka-art.jp/event-post/nichibiten50-20261208/"
+   "id": "https://www.shigamuseum.jp/exhibitions/15522/@2026-12-09",
+   "title": "常設展 ニューSMoAコレクション+京都画壇の動物画",
+   "kind": "exhibition",
+   "museumId": "shiga",
+   "start": "2026-12-09",
+   "end": "2027-02-14",
+   "url": "https://www.shigamuseum.jp/exhibitions/15522/"
   },
   {
    "id": "https://www.shigamuseum.jp/exhibitions/13627/@2026-12-09",
@@ -343,86 +316,6 @@
    "start": "2026-12-09",
    "end": "2026-12-16",
    "url": "https://www.shigamuseum.jp/exhibitions/14900/"
-  },
-  {
-   "id": "https://www.minpaku.ac.jp/ai1ec_event/76921@2026-12-10",
-   "title": "文化遺産防災のための日本・トルコ国際シンポジウム 災害復興と文化遺産",
-   "kind": "event",
-   "museumId": "minpaku",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "url": "https://www.minpaku.ac.jp/ai1ec_event/76921",
-   "startTime": "15:00",
-   "endTime": "20:00"
-  },
-  {
-   "id": "https://nakka-art.jp/event-post/daiei-20261211/@2026-12-11",
-   "title": "ギャラリートーク 大英博物館日本美術コレクション 百花繚乱〜海を越えた江戸絵画 関連イベント 学芸員によるギャラリートーク",
-   "kind": "event",
-   "museumId": "nakka",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "url": "https://nakka-art.jp/event-post/daiei-20261211/"
-  },
-  {
-   "id": "https://www.minpaku.ac.jp/ai1ec_event/73325@2026-12-12",
-   "title": "みんぱく映画会「民族文化映像研究所と萱野茂――初期作品を振り返る」",
-   "kind": "event",
-   "museumId": "minpaku",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "url": "https://www.minpaku.ac.jp/ai1ec_event/73325",
-   "startTime": "13:30",
-   "endTime": "16:00"
-  },
-  {
-   "id": "https://www.shigamuseum.jp/events/15105/@2026-12-12",
-   "title": "もしも、県美をつくるなら?ー設計のプロセスに触れ、滋賀にふさわしい美術館を考えるワークショップー",
-   "kind": "event",
-   "museumId": "shiga",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "url": "https://www.shigamuseum.jp/events/15105/"
-  },
-  {
-   "id": "https://www.minpaku.ac.jp/ai1ec_event/76855@2026-12-12",
-   "title": "境界をつくり、横断し、再編する――エスニシティ、宗教、身体化された共在",
-   "kind": "event",
-   "museumId": "minpaku",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "url": "https://www.minpaku.ac.jp/ai1ec_event/76855"
-  },
-  {
-   "id": "https://www.minpaku.ac.jp/ai1ec_event/75477@2026-12-12",
-   "title": "点字体験ワークショップ【12月】",
-   "kind": "event",
-   "museumId": "minpaku",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "url": "https://www.minpaku.ac.jp/ai1ec_event/75477",
-   "startTime": "12:00",
-   "endTime": "15:30"
-  },
-  {
-   "id": "https://www.momaw.jp/event/20261213talkevent/@2026-12-13",
-   "title": "トークイベント「もののをかしをめぐって」 前川修×鈴木崇",
-   "kind": "event",
-   "museumId": "momaw",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "url": "https://www.momaw.jp/event/20261213talkevent/"
-  },
-  {
-   "id": "https://www.minpaku.ac.jp/ai1ec_event/76374@2026-12-13",
-   "title": "第2回 アクセシビリティから考える 博物館の社会連携ワークショップ— 博物館と若者をつなぐものは何か",
-   "kind": "event",
-   "museumId": "minpaku",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "url": "https://www.minpaku.ac.jp/ai1ec_event/76374",
-   "startTime": "13:00",
-   "endTime": "16:30"
   },
   {
    "id": "https://nakka-art.jp/event-post/nichibiten50-20261215/@2026-12-15",
@@ -519,6 +412,15 @@
    "url": "https://www.minpaku.ac.jp/ai1ec_event/74585",
    "startTime": "14:30",
    "endTime": "15:00"
+  },
+  {
+   "id": "https://www.shigamuseum.jp/exhibitions/15519/@2026-12-22",
+   "title": "常設展 ニューSMoAコレクション+佐川晃司展関連展示 色とかたちの先へ",
+   "kind": "exhibition",
+   "museumId": "shiga",
+   "start": "2026-12-22",
+   "end": "2027-04-04",
+   "url": "https://www.shigamuseum.jp/exhibitions/15519/"
   },
   {
    "id": "https://www.kyohaku.go.jp/jp/exhibitions/feature/b/2026_sheep/@2026-12-22",
@@ -628,6 +530,37 @@
    "endTime": "15:00"
   },
   {
+   "id": "https://www.osakamushis.jp/news/2026/waku_kippu.html@2027-01-10",
+   "title": "わくわく子ども教室「展示解説&切符づくり」のお知らせ ( )",
+   "kind": "event",
+   "museumId": "osakamushis",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "url": "https://www.osakamushis.jp/news/2026/waku_kippu.html"
+  },
+  {
+   "id": "https://www.minpaku.ac.jp/ai1ec_event/77579@2027-01-11",
+   "title": "「西アフリカのお話し会」の公演",
+   "kind": "event",
+   "museumId": "minpaku",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "url": "https://www.minpaku.ac.jp/ai1ec_event/77579",
+   "startTime": "11:30",
+   "endTime": "14:00"
+  },
+  {
+   "id": "https://www.minpaku.ac.jp/ai1ec_event/77580@2027-01-11",
+   "title": "干支の動物で絵馬を作ろう",
+   "kind": "event",
+   "museumId": "minpaku",
+   "start": "2027-01-11",
+   "end": "2027-01-11",
+   "url": "https://www.minpaku.ac.jp/ai1ec_event/77580",
+   "startTime": "10:30",
+   "endTime": "15:30"
+  },
+  {
    "id": "https://kyotocity-kyocera.museum/exhibition/20270115-20270314@2027-01-15",
    "title": "[2026冬期]コレクションルーム 特集「時を塗る-京都のうるしが映した近代」",
    "kind": "exhibition",
@@ -647,7 +580,7 @@
   },
   {
    "id": "https://kyotocity-kyocera.museum/exhibition/20270115-20270418@2027-01-15",
-   "title": "藤野裕美子",
+   "title": "藤野裕美子:事物の地平",
    "kind": "exhibition",
    "museumId": "kyocera",
    "start": "2027-01-15",
@@ -682,6 +615,15 @@
    "start": "2027-01-16",
    "end": "2027-02-14",
    "url": "https://www.pref.nara.lg.jp/n044/p105073.html"
+  },
+  {
+   "id": "https://www.shigamuseum.jp/events/15329/@2027-01-16",
+   "title": "展覧会関連イベント 「佐川晃司展 絵画、居場所のこと」作家によるギャラリートーク 、1.23(土)、2.6(土)、2.13(土)、2.20(土)、3.6(土)、3.13(土)",
+   "kind": "event",
+   "museumId": "shiga",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "url": "https://www.shigamuseum.jp/events/15329/"
   },
   {
    "id": "https://www.kyohaku.go.jp/jp/events/event/20270116_foreign/@2027-01-16",
@@ -757,6 +699,15 @@
    "endTime": "15:00"
   },
   {
+   "id": "https://nakka-art.jp/exhibition-post/osaka-directory-dir15/@2027-01-23",
+   "title": "Osaka Directory 15 Supported by RICHARD MILLE 乾 真裕子",
+   "kind": "exhibition",
+   "museumId": "nakka",
+   "start": "2027-01-23",
+   "end": "2027-02-21",
+   "url": "https://nakka-art.jp/exhibition-post/osaka-directory-dir15/"
+  },
+  {
    "id": "https://nakka-art.jp/event-post/osaka-directory15-20270123/@2027-01-23",
    "title": "Osaka Directory 15 Supported by RICHARD MILLE 乾 真裕子 関連イベント 大阪中之島美術館 アーティスト・トーク",
    "kind": "event",
@@ -764,15 +715,6 @@
    "start": "2027-01-23",
    "end": "2027-01-23",
    "url": "https://nakka-art.jp/event-post/osaka-directory15-20270123/"
-  },
-  {
-   "id": "https://nakka-art.jp/exhibition-post/osaka-directory-dir15/@2027-01-23",
-   "title": "Osaka Directory 15 Supported by RICHARD MILLE 大阪中之島美術館 乾 真裕子",
-   "kind": "exhibition",
-   "museumId": "nakka",
-   "start": "2027-01-23",
-   "end": "2027-02-21",
-   "url": "https://nakka-art.jp/exhibition-post/osaka-directory-dir15/"
   },
   {
    "id": "https://www.osakamushis.jp/news/2026/rekihakukoza2026_5.html@2027-01-23",
@@ -802,6 +744,15 @@
    "start": "2027-01-27",
    "end": "2027-01-27",
    "url": "https://www.nmao.go.jp/events/event/chichana_bjtour_20270127/"
+  },
+  {
+   "id": "https://www.shigamuseum.jp/events/15333/@2027-01-30",
+   "title": "展覧会関連イベント 「佐川晃司展 絵画、居場所のこと」トークイベント 佐川晃司×沢山遼",
+   "kind": "event",
+   "museumId": "shiga",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "url": "https://www.shigamuseum.jp/events/15333/"
   },
   {
    "id": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/@2027-01-30",
@@ -933,6 +884,15 @@
    "url": "https://www.pref.nara.lg.jp/n044/p105073.html"
   },
   {
+   "id": "https://www.shigamuseum.jp/exhibitions/15516/@2027-02-16",
+   "title": "常設展 ニューSMoAコレクション+春挙一門と野口家の画家たち",
+   "kind": "exhibition",
+   "museumId": "shiga",
+   "start": "2027-02-16",
+   "end": "2027-04-04",
+   "url": "https://www.shigamuseum.jp/exhibitions/15516/"
+  },
+  {
    "id": "https://www.minpaku.ac.jp/ai1ec_event/72963@2027-02-20",
    "title": "文字と声の連環――セネガル・イスラームの伝承とデジタル時代",
    "kind": "event",
@@ -962,6 +922,15 @@
    "start": "2027-02-24",
    "end": "2027-02-24",
    "url": "https://www.nmao.go.jp/events/event/chichana_bjtour_20270224/"
+  },
+  {
+   "id": "https://www.shigamuseum.jp/events/15335/@2027-02-27",
+   "title": "展覧会関連イベント 「佐川晃司展 絵画、居場所のこと」トークイベント 佐川晃司×保坂健二朗",
+   "kind": "event",
+   "museumId": "shiga",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "url": "https://www.shigamuseum.jp/events/15335/"
   },
   {
    "id": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/@2027-02-27",
@@ -1015,6 +984,15 @@
    "endTime": "15:00"
   },
   {
+   "id": "https://nakka-art.jp/exhibition-post/turner2027/@2027-03-13",
+   "title": "大阪中之島美術館 テート美術館 ターナー展 ——崇高の絵画、現代美術との対話",
+   "kind": "exhibition",
+   "museumId": "nakka",
+   "start": "2027-03-13",
+   "end": "2027-06-27",
+   "url": "https://nakka-art.jp/exhibition-post/turner2027/"
+  },
+  {
    "id": "https://www.miho.jp/exhibition/spring2027/@2027-03-13",
    "title": "永遠の北朝 響きあう東西の理想郷へのあゆみ(仮題) 北館",
    "kind": "exhibition",
@@ -1065,12 +1043,21 @@
   },
   {
    "id": "https://www.shigamuseum.jp/events/15100/@2027-03-20",
-   "title": "企画展「佐川晃司 絵画、居場所のこと」関連ワークショップ「木炭ドローイング!」",
+   "title": "企画展「佐川晃司展 絵画、居場所のこと」関連ワークショップ「木炭ドローイング!」",
    "kind": "event",
    "museumId": "shiga",
    "start": "2027-03-20",
    "end": "2027-03-20",
    "url": "https://www.shigamuseum.jp/events/15100/"
+  },
+  {
+   "id": "https://www.nmao.go.jp/events/event/ws_20270320/@2027-03-20",
+   "title": "国立国際美術館プレ50周年記念プログラム 中之島から見る国立国際美術館/国立国際美術館から見る中之島 ワークショップ2:雑草観察と現代美術鑑賞",
+   "kind": "event",
+   "museumId": "nmao",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "url": "https://www.nmao.go.jp/events/event/ws_20270320/"
   },
   {
    "id": "https://www.kyohaku.go.jp/jp/events/sat/sat-lec_202701/@2027-03-20",
@@ -1096,7 +1083,7 @@
   },
   {
    "id": "https://bbpmuseum.jp/exhibition/bb%e3%83%97%e3%83%a9%e3%82%b6%e7%be%8e%e8%a1%93%e9%a4%a8%e3%82%b3%e3%83%ac%e3%82%af%e3%82%b7%e3%83%a7%e3%83%b3%e5%b1%95%e3%80%80%e3%83%9d%e3%83%a9%e3%83%aa%e3%82%b9%e3%80%80-%e4%bb%ae%e7%a7%b0@2027-04-06",
-   "title": "BBプラザ美術館コレクション展 ポラリス (仮称)",
+   "title": "BBプラザ美術館コレクション展 ポラリス",
    "kind": "exhibition",
    "museumId": "bbp",
    "start": "2027-04-06",
@@ -1176,8 +1163,17 @@
    "url": "https://www.aham.jp/exhibition/future/leiji-m-999/"
   },
   {
+   "id": "https://www.kyohaku.go.jp/jp/exhibitions/special/2027_conservation/@2027-08-10",
+   "title": "特別展 京都国立博物館開館130周年記念 特別展 文化財修理の現在地",
+   "kind": "exhibition",
+   "museumId": "kyohaku",
+   "start": "2027-08-10",
+   "end": "2027-09-12",
+   "url": "https://www.kyohaku.go.jp/jp/exhibitions/special/2027_conservation/"
+  },
+  {
    "id": "https://bbpmuseum.jp/exhibition/%e5%9c%b0%e7%90%83%e3%81%8c%e6%9c%80%e6%9c%9f%e3%82%92%e8%bf%8e%e3%81%88%e3%82%8b%e3%81%be%e3%81%a7%e3%81%ab%e8%a6%8b%e3%81%9b%e3%81%a6%e3%81%8a%e3%81%8d%e3%81%9f%e3%81%84%e2%80%95%e4%b8%89%e6%b5%a6@2027-09-14",
-   "title": "地球が最期を迎えるまでに見せておきたい―三浦徹コレクション ―タカハシノブオ・高野卯港・松村光秀・堀尾昭子・堀尾貞治 ―(仮称)",
+   "title": "地球が最期を迎えるまでに見せておきたい―三浦徹コレクション",
    "kind": "exhibition",
    "museumId": "bbp",
    "start": "2027-09-14",
@@ -1201,6 +1197,15 @@
    "start": "2027-10-08",
    "end": "2027-12-05",
    "url": "https://www.kyohaku.go.jp/jp/exhibitions/special/2027_shimadzu/"
+  },
+  {
+   "id": "https://www.osaka-art-museum.jp/special_exhibition/mucha@2027-10-16",
+   "title": "ミュシャ・トラスト所蔵 特別展「ミュシャ-祈りとヴィジョン」知られざる〈スラヴ叙事詩〉への軌跡",
+   "kind": "exhibition",
+   "museumId": "oam",
+   "start": "2027-10-16",
+   "end": "2028-01-23",
+   "url": "https://www.osaka-art-museum.jp/special_exhibition/mucha"
   }
  ]
 }
